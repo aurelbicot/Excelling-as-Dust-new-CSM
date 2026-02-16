@@ -1,0 +1,11 @@
+{
+  "name": "dust-case",
+  "version": "1.0.0",
+  "description": "Dust CSM Strategic Ideas",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step needed'"
+  },
+  "devDependencies": {}
+}
+

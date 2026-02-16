@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dust CSM - Idées Stratégiques</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #ffffff;
+            min-height: 100vh;
+            overflow-y: auto;
+            padding: 40px;
+        }
+
+        .intro {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #2a2a2a;
+            margin-bottom: 30px;
+            font-weight: 500;
+            max-width: 1200px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto;
+            gap: 30px;
+            min-height: calc(100vh - 180px);
+        }
+
+        .idea {
+            background: #fafafa;
+            border-radius: 12px;
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #e5e5e5;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .idea:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        .idea-number {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .idea-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            line-height: 1.3;
+        }
+
+        .idea-description {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #4a4a4a;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .kpis {
+            margin-top: auto;
+            padding-top: 20px;
+            border-top: 1px solid #e5e5e5;
+        }
+
+        .kpis-title {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+            color: #666;
+        }
+
+        .kpis-list {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #666;
+        }
+
+        /* Couleurs Dust par idée */
+        .idea-1 .idea-number,
+        .idea-1 .idea-title {
+            color: rgba(16, 185, 130);
+        }
+
+        .idea-2 .idea-number,
+        .idea-2 .idea-title {
+            color: rgba(248, 114, 113);
+        }
+
+        .idea-3 .idea-number,
+        .idea-3 .idea-title {
+            color: rgba(59, 130, 246);
+        }
+
+        .idea-4 .idea-number,
+        .idea-4 .idea-title {
+            color: rgba(253, 210, 79);
+        }
+
+        /* Mettre KPI en gras */
+        .kpis-list {
+            font-weight: normal;
+        }
+
+        .kpis-list strong,
+        .kpis-title {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="intro">
+        These are the convictions I would bring as a CSM at Dust: <strong>structured activation</strong>, <strong>product-driven thinking</strong>, and <strong>relentless focus on real usage over&nbsp;surface metrics</strong>.
+    </div>
+    <div class="container">
+        <!-- Idée 1: Release-Driven Customer Activation -->
+        <div class="idea idea-1">
+            <div class="idea-number">⚡</div>
+            <div class="idea-title">Release-Driven Customer Activation</div>
+            <div class="idea-description">
+                Track each account's <strong>stack</strong> and <strong>active integrations</strong> in the <strong>CRM</strong>, then <strong>automatically match</strong> it against Dust releases. When a release unlocks a relevant <strong>connector</strong>, <strong>permission model</strong>, or <strong>capability</strong> for a given customer, trigger a <strong>targeted outreach</strong> with a <strong>concrete use case</strong> and a clear next step. No generic "what's new", only <strong>contextual activation</strong> that turns releases into <strong>measurable adoption</strong>. For example, your February 11th release (<a href="https://docs.dust.tt/changelog" target="_blank" style="color: rgba(16, 185, 130); text-decoration: underline;">https://docs.dust.tt/changelog</a>) for clients using Google stack.
+            </div>
+            <div class="kpis">
+                <div class="kpis-title"><strong>KPIs</strong></div>
+                <div class="kpis-list">
+                    <ul style="list-style-type: disc; margin-left: 20px;">
+                        <li>% eligible accounts identified per release</li>
+                        <li>Time from release to first touch</li>
+                        <li>Activation rate among eligible accounts</li>
+                        <li>Expansion or retention impact linked to release-driven activation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Idée 2: Native Agent for Agent Building -->
+        <div class="idea idea-2">
+            <div class="idea-number">🎯</div>
+            <div class="idea-title">Native Agent for Agent Building</div>
+            <div class="idea-description">
+                The <strong>first agent</strong> determines whether Dust becomes <strong>essential</strong> or stays experimental. Build a <strong>native assistant</strong> inside Dust that guides customers to create their first <strong>business-critical agent</strong>: <strong>interview</strong> the person to understand their needs, pick the right <strong>workflow</strong>, structure the <strong>prompt</strong>, suggest <strong>guardrails</strong>, reduce complexity, and ship something used in <strong>production</strong> within days. One <strong>strong agent</strong> beats ten unused ones.
+            </div>
+            <div class="kpis">
+                <div class="kpis-title"><strong>KPIs</strong></div>
+                <div class="kpis-list">
+                    <ul style="list-style-type: disc; margin-left: 20px;">
+                        <li>Time-to-first-agent</li>
+                        <li>% accounts with a production agent &lt; 30 days</li>
+                        <li>30/60-day activation rate</li>
+                        <li>Early churn</li>
+                        <li>Average iterations before production</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Idée 3: Structured Agent Iteration Reviews -->
+        <div class="idea idea-3">
+            <div class="idea-number">🔍</div>
+            <div class="idea-title">Structured Agent Iteration Reviews</div>
+            <div class="idea-description">
+                Adoption is not enough, <strong>reliability</strong> creates <strong>trust</strong>. Implement <strong>structured reviews</strong> for key accounts to <strong>audit</strong> agent <strong>design</strong>, <strong>orchestration</strong>, <strong>guardrails</strong> and <strong>failure modes</strong>, then deliver a clear <strong>improvement plan</strong>. The output is dual: <strong>higher-quality agents</strong> for customers and a consistent <strong>feedback loop</strong> to Product based on <strong>real-world patterns</strong>.
+            </div>
+            <div class="kpis">
+                <div class="kpis-title"><strong>KPIs</strong></div>
+                <div class="kpis-list">
+                    <ul style="list-style-type: disc; margin-left: 20px;">
+                        <li>Error rate reduction</li>
+                        <li>Usage uplift post-review</li>
+                        <li>Number of actionable product insights shipped</li>
+                        <li>NRR of reviewed accounts</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Idée 4: Value Realization Index -->
+        <div class="idea idea-4">
+            <div class="idea-number">📊</div>
+            <div class="idea-title">Value Realization Index (Optional)</div>
+            <div class="idea-description">
+                If not already existing, complement <strong>activity metrics</strong> with a <strong>value index</strong> measuring <strong>operational dependency</strong>, not just usage. Score whether Dust is powering <strong>business-critical workflows</strong>, how <strong>recurrent</strong> the value is, and how deeply it is <strong>embedded</strong> in day-to-day processes. Use it to <strong>prioritize accounts</strong>, surface <strong>churn risk</strong> early, and spot <strong>expansion opportunities</strong>.
+            </div>
+            <div class="kpis">
+                <div class="kpis-title"><strong>KPIs</strong></div>
+                <div class="kpis-list">
+                    <ul style="list-style-type: disc; margin-left: 20px;">
+                        <li>% accounts with a business-critical agent</li>
+                        <li>Correlation index vs churn</li>
+                        <li>Correlation index vs expansion</li>
+                        <li>Time-to-dependency</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
